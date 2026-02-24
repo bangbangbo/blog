@@ -1,0 +1,173 @@
+{
+  "headline": "Lockdown Trimmer",
+  "content": [
+    {
+      "type": "text",
+      "value": "During the COVID-19 pandemic, the entire world was locked inside. Streets empty. Markets closed. Barber shops vanished like they never existed."
+    },
+    {
+      "type": "text",
+      "value": "We were sitting at home every day. Eating. Sleeping. Questioning life."
+    },
+    {
+      "type": "text",
+      "value": "Back then, my brother bought a local Chinese trimmer. Pure `jugad` technology. The kind of device that works emotionally, not electrically."
+    },
+    {
+      "type": "text",
+      "value": "I used it maybe two times. Every time I switched it on, the battery would immediately give up like it had no purpose in life."
+    },
+    {
+      "type": "text",
+      "value": "Fast forward 4–5 years."
+    },
+    {
+      "type": "text",
+      "value": "One random day, I remembered that trash trimmer. And suddenly… I had a mission."
+    },
+    {
+      "type": "text",
+      "value": "Not beard. Not hair."
+    },
+    {
+      "type": "text",
+      "value": "Balls."
+    },
+    {
+      "type": "text",
+      "value": "Operation Smooth Balls had officially begun."
+    },
+    {
+      "type": "text",
+      "value": "First challenge: find the trimmer. I wasted more than one hour digging through drawers, boxes, cables, old chargers, and things that legally qualify as electronic fossils."
+    },
+    {
+      "type": "text",
+      "value": "Finally found it. Covered in dust. Looking at me like, 'You came back?'"
+    },
+    {
+      "type": "text",
+      "value": "Now I had two options."
+    },
+    {
+      "type": "text",
+      "value": "Option 1 was responsible and mature. So obviously we skipped it."
+    },
+    {
+      "type": "text",
+      "value": "Option 2: Remove the circuit board and run the motor directly using AC power. [evil engineer laughter]"
+    },
+    {
+      "type": "text",
+      "value": "But from past experience, I knew something important: you cannot plug a tiny `3.7V` motor directly into a `220V` socket unless you want sparks, smoke, and a new haircut for your entire house."
+    },
+    {
+      "type": "text",
+      "value": "So I needed a plan."
+    },
+    {
+      "type": "text",
+      "value": "Step 1: Convert `220V → 5V` using an old phone charger."
+    },
+    {
+      "type": "text",
+      "value": "Luckily, I had many broken data cables at home. I grabbed one, peeled it  connected the power wires, and boom — the motor started running."
+    },
+    {
+      "type": "text",
+      "value": "But it was running too fast. Like it drank three energy drinks."
+    },
+    {
+      "type": "text",
+      "value": "The adapter was `5V`. The motor was rated around `3.7V`."
+    },
+    {
+      "type": "text",
+      "value": "Now the real mission appeared: `5V → 3.7V`."
+    },
+    {
+      "type": "text",
+      "value": "Normally, when we want to step down voltage, we think about transformers. But transformers are big. And I needed something small enough to fit inside this cheap plastic warrior."
+    },
+    {
+      "type": "text",
+      "value": "Then it hit me."
+    },
+    {
+      "type": "text",
+      "value": "`Silicon Diode.`"
+    },
+    {
+      "type": "text",
+      "value": "Each silicon diode drops around `0.7V`. So two in series would drop `1.4V`."
+    },
+    {
+      "type": "text",
+      "value": "Math time: `5.0V - 1.4V = 3.6V`."
+    },
+    {
+      "type": "text",
+      "value": "Beautiful. Elegant. Almost perfect."
+    },
+    {
+      "type": "text",
+      "value": "I grabbed my bike keys and went diode hunting. After visiting 6–7 shops, I finally found some."
+    },
+    {
+      "type": "text",
+      "value": "Plot twist: he didn’t have the small 0.7V diodes I imagined in my genius brain. He gave me two bigger ones."
+    },
+    {
+      "type": "text",
+      "value": "I accepted my fate and went home."
+    },
+    {
+      "type": "text",
+      "value": "After 10 minutes of questionable soldering, mild panic, and slightly burnt fingertips, the circuit was ready."
+    },
+    {
+      "type": "text",
+      "value": "I assembled everything carefully. Closed the case. Plugged it in."
+    },
+    {
+      "type": "text",
+      "value": "Pressed the switch."
+    },
+    {
+      "type": "text",
+      "value": "Nothing."
+    },
+    {
+      "type": "text",
+      "value": "The bigger diodes were dropping too much voltage. The motor refused to spin. My balls waited in silence."
+    },
+    {
+      "type": "text",
+      "value": "So I opened it again. Removed one diode. Re-soldered the connection like a mad scientist on deadline."
+    },
+    {
+      "type": "text",
+      "value": "Closed it again. Deep breath."
+    },
+    {
+      "type": "text",
+      "value": "Switch on."
+    },
+    {
+      "type": "text",
+      "value": "The motor spun. Slightly faster than ideal. Slightly dangerous. But alive."
+    },
+    {
+      "type": "text",
+      "value": "And that, ladies and gentlemen, is how lockdown trimmer clean my balls."
+    },
+    {
+      "type": "text",
+      "value": "Mission Complete."
+    },
+    {
+      "type":"image",
+      "value":"img/trimmer.jpg"
+    }
+  ]
+}

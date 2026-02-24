@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>BangBangBo</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.iconify.design/iconify-icon/1.0.8/iconify-icon.min.js"></script>
+</head>
+
+<body class="pink">
+    <div class="container">
+        <header>
+            <div>
+                <h1>BangBangBo</h1>
+            </div>
+
+            <div class="right-panel">
+                <img src="img/elephant.png" alt="Elephant" class="elephant" id="themeToggle">
+            </div>
+        </header>
+        <main>
+            <aside class="sidebar">
+                <ul id="blogList">
+                    <li onclick="loadDefault()">Home</li>
+                    <li onclick="loadBlog('blog1')">Lockdown Trimmer</li>
+                </ul>
+            </aside>
+
+            <section class="content">
+                <h2 id="headline"></h2>
+                <div id="blogContent">
+                    <h2 id="headline">An Elephant</h2>
+                    <div id="blogContent">
+                        
+                    </div>
+                </div>
+            </section>
+        </main>
+        <img src="img/banner.png" alt="Elephant" width="100%" />
+    </div>
+    <script src="logic.js"></script>
+</body>
+
+</html>

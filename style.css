@@ -1,0 +1,215 @@
+@import url('https://fonts.googleapis.com/css2?family=Fontdiner+Swanky&display=swap');
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BASE HEIGHT FIX */
+html, body {
+    height: 100%;
+}
+
+/* THEMES */
+body.light {
+    --bg: #ffffff;
+    --text: #222;
+    --box: #f4f4f4;
+}
+
+body.pink {
+    --bg: #f6d6df;
+    --text: #b12727;
+    --box: #e9b8c5;
+}
+
+body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: Arial, sans-serif;
+    transition: 0.3s ease;
+}
+
+/* LAYOUT */
+.container {
+    width: 50%;
+    min-height: calc(100vh - 80px);
+    margin: 0px auto;
+    padding: 40px;
+}
+
+/* HEADER */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+header h1 {
+    font-family: "Fontdiner Swanky", serif;
+    font-size: 70px;
+    font-weight: 500;
+    line-height: 1.1;
+}
+
+.right-panel {
+    text-align: center;
+}
+
+.elephant {
+    width: 320px;
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* MAIN */
+main {
+    display: flex;
+    border: 2px solid var(--text);
+    padding: 30px;
+    background: var(--box);
+}
+
+/* SIDEBAR */
+.sidebar {
+    width: 200px;
+    border-right: 2px solid var(--text);
+    padding-right: 20px;
+}
+
+.sidebar ul {
+    list-style: none;
+}
+
+.sidebar li {
+    margin-bottom: 15px;
+    cursor: pointer;
+}
+
+.sidebar li:hover {
+    text-decoration: underline;
+}
+
+/* CONTENT */
+.content {
+    flex: 1;
+    padding-left: 30px;
+}
+
+.content h2 {
+    margin-bottom: 20px;
+    font-family: "Fontdiner Swanky", serif;
+}
+
+/* BLOG CONTENT */
+.content img {
+    max-width: 100%;
+    margin: 20px 0;
+}
+
+.inline-img {
+    height: 1em;
+    vertical-align: middle;
+}
+
+a {
+    text-decoration: underline;
+    color: inherit;
+}
+
+code {
+    font-family: monospace;
+    background: rgba(0,0,0,0.08);
+    padding: 2px 6px;
+    border-radius: 4px;
+}
+
+button {
+    padding: 6px 12px;
+    border: 1px solid var(--text);
+    background: transparent;
+    cursor: pointer;
+}
+
+button:hover {
+    background: var(--text);
+    color: var(--bg);
+}
+
+/* ============================= */
+/* RESPONSIVE BREAKPOINTS */
+/* ============================= */
+
+/* Tablet */
+@media (max-width: 1024px) {
+
+    .container {
+        width: 80%;
+    }
+
+    .elephant {
+        width: 220px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+
+    .container {
+        width: 92%;
+        padding: 25px;
+        margin: 20px auto;
+    }
+
+    header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    
+
+    .right-panel {
+        align-self: center;
+    }
+
+    .elephant {
+        width: 180px;
+        margin-top: 10px;
+    }
+
+    main {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .sidebar {
+        width: 100%;
+        border-right: none;
+        border-bottom: 2px solid var(--text);
+        padding-right: 0;
+        padding-bottom: 15px;
+        margin-bottom: 15px;
+    }
+
+    .content {
+        padding-left: 0;
+    }
+}
+
+/* Small Mobile */
+@media (max-width: 480px) {
+
+  
+
+    .elephant {
+        width: 140px;
+    }
+
+    .container {
+        padding: 18px;
+    }
+}
