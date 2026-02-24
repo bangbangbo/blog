@@ -1,1 +1,1 @@
-Link : bangbangbo,github.io/blog
+Link : https://bangbangbo.github.io/blog
